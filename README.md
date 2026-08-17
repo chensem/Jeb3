@@ -1,3 +1,5 @@
+
+
 # Jeb3
 Jeb3 Demo (include mips &amp;&amp; arm64 &amp;&amp; elf &amp;&amp; pe &amp;&amp; wasm decompiler) without limit 
 Patch the file use javasist.
@@ -36,7 +38,7 @@ Patch the file use javasist.
 ## Directory Tree
 * src (the source code) 
 * jeb.jar the jeb3_demo core api 
-* clean.sh ...
+* clean_jar.sh ...
 
 ## Full Usage
 1. copy the origin jeb.jar at $PATH_JEB_DEMO$/bin/app to the root path of the project
